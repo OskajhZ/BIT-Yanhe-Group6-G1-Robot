@@ -1,0 +1,17 @@
+/rl/
+__pycache__/
+*.pyc
+*.ppt*
+/benchmark/paths/
+/benchmark/films/
+/benchmark/fig/
+/navigation/rerun.npy
+/navigation/*.jpg
+/navigation/*.mp4
+/start_offset/*.gif
+/start_offset/*.jpg
+/start_offset/tracks/*.npy
+!/start_offset/tracks/6_11_0.7.npy
+!/start_offset/tracks/6_11_0.9.npy
+!/start_offset/tracks/6_7_0.7.npy
+!/start_offset/tracks/6_7_0.9.npy

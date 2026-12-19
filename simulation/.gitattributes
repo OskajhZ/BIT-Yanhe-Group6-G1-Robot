@@ -1,0 +1,6 @@
+*.npy binary
+*.xz binary
+*.mp4 binary
+*.csv text eol=lf
+*.py text eol=lf
+*.md text eol=lf
